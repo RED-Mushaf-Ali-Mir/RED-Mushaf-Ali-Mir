@@ -22,14 +22,14 @@ I learn by building things from scratch: a `ptrace`-based process tracer, an aut
 > Both projects below are in progress. The face login work is experimental and **not for production security**.
 
 **Linux face login** · Python, OpenCV, C, PAM  
-Face verification with YuNet + SFace, plus a from-scratch C PAM module for `sudo`. Next up: liveness detection and FAR/FRR evaluation. [PLACEHOLDER: repo link]
+Face verification with YuNet + SFace, plus a from-scratch C PAM module for `sudo`. Next up: liveness detection and FAR/FRR evaluation.(https://github.com/RED-Mushaf-Ali-Mir/linux-face-auth)
 
 **Software load balancer** · Python asyncio, Nginx, HAProxy, Docker  
-My CS3001 Computer Networks project, with health checks and dynamic traffic distribution. I lead a small team. [PLACEHOLDER: repo link]
+My CS3001 Computer Networks project, with health checks and dynamic traffic distribution. I lead a small team. (https://github.com/RED-Mushaf-Ali-Mir/Software-Load-Balancer-With-Health-Checks)
 
 ## Featured projects
 
-**[Mtrace](PLACEHOLDER-MTRACE-REPO-URL)** · Linux, `ptrace`, ncurses  
+**[Mtrace](https://github.com/RED-Mushaf-Ali-Mir/Custom-Process-Tracer-With-Ptrace-Mtrace-)** · Linux, `ptrace`, ncurses  
 A mini `strace`: traces Linux processes system call by system call and shows them in a terminal UI.
 
 **[Neural_Net_Implementation](https://github.com/RED-Mushaf-Ali-Mir/Neural_Net_Implementation)** + **[Generative-Pre-trained-Transformer](https://github.com/RED-Mushaf-Ali-Mir/Generative-Pre-trained-Transformer)** · Python, PyTorch  
